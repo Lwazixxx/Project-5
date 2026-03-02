@@ -1,0 +1,23 @@
+    body{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+background-color: aliceblue;
+color: black;
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+}
+
+button.tf{
+
+padding: 10px 20px;
+background-color: transparent;
+border: 2px solid black;
+font-size: medium;
+cursor: pointer;    
+
+}
+
+body.dark{
+    background-color: black;
+    color: aliceblue;
+}
